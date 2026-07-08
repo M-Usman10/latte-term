@@ -1,4 +1,4 @@
-# beautiful-mac-terminal ☕
+# latte-terminal ☕
 
 A beautiful, **light-themed** macOS terminal setup with virtually zero added latency (~20ms shell startup).
 
@@ -15,7 +15,7 @@ A beautiful, **light-themed** macOS terminal setup with virtually zero added lat
 ## Install
 
 ```sh
-git clone https://github.com/M-Usman10/beautiful-mac-terminal.git && cd beautiful-mac-terminal && ./install.sh
+git clone https://github.com/M-Usman10/latte-terminal.git && cd latte-terminal && ./install.sh
 ```
 
 Then open a new Terminal window. That's it!
